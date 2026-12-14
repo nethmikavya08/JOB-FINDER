@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>JobFinder - Online Job Portal</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+
+    <header>
+        <nav class="navbar">
+
+            <div class="logo">
+                Job<span>Finder</span>
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#jobs">Find Jobs</a></li>
+                <li><a href="#about">About</a></li>
+            </ul>
+
+            <a href="#jobs" class="nav-btn">Explore Jobs</a>
+
+        </nav>
+    </header>
+
+
+    <!-- Hero Section -->
+
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <h1>
+                Find Your Dream
+                <span>Career Today!</span>
+            </h1>
+
+            <p>
+                Discover exciting career opportunities
+                and find the perfect job for your future.
+            </p>
+
+            <a href="#jobs" class="primary-btn">
+                Explore Jobs
+            </a>
+
+        </div>
+
+        <div class="hero-image">
+
+            <div class="hero-card">
+                <h2>500+</h2>
+                <p>Available Jobs</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Statistics Section -->
+
+    <section class="stats">
+
+        <div class="stat-box">
+            <h2>500+</h2>
+            <p>Job Opportunities</p>
+        </div>
+
+        <div class="stat-box">
+            <h2>200+</h2>
+            <p>Companies</p>
+        </div>
+
+        <div class="stat-box">
+            <h2>1000+</h2>
+            <p>Job Seekers</p>
+        </div>
+
+    </section>
+
+
+    <!-- Job Search Section -->
+
+    <section class="jobs-section" id="jobs">
+
+        <div class="section-title">
+
+            <h2>Explore Job Opportunities</h2>
+
+            <p>
+                Find the right opportunity for your career.
+            </p>
+
+        </div>
+
+
+        <!-- Search Bar -->
+
+        <div class="search-container">
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search job title or company..."
+            >
+
+            <select id="categoryFilter">
+
+                <option value="All">All Categories</option>
+                <option value="IT">IT</option>
+                <option value="Design">Design</option>
+                <option value="Marketing">Marketing</option>
+                <option value="Finance">Finance</option>
+
+            </select>
+
+            <select id="locationFilter">
+
+                <option value="All">All Locations</option>
+                <option value="Colombo">Colombo</option>
+                <option value="Vavuniya">Vavuniya</option>
+                <option value="Jaffna">Jaffna</option>
+                <option value="Remote">Remote</option>
+
+            </select>
+
+            <button onclick="searchJobs()">
+                Search
+            </button>
+
+        </div>
+
+
+        <!-- Job Listings -->
+
+        <div class="job-container" id="jobContainer">
+
+        </div>
+
+    </section>
+
+
+    <!-- About Section -->
+
+    <section class="about-section" id="about">
+
+        <h2>About JobFinder</h2>
+
+        <p>
+            JobFinder is an online job portal designed to
+            connect job seekers with potential employers.
+
+            Our platform helps users discover job opportunities,
+            search careers and apply for suitable positions.
+        </p>
+
+    </section>
+
+
+    <!-- Footer -->
+
+    <footer>
+
+        <h2>JobFinder</h2>
+
+        <p>
+            Connecting Talent with Opportunities.
+        </p>
+
+        <p>
+            © 2026 JobFinder. All Rights Reserved.
+        </p>
+
+    </footer>
+
+
+    <!-- Application Modal -->
+
+    <div class="modal" id="applicationModal">
+
+        <div class="modal-content">
+
+            <span class="close-btn" onclick="closeModal()">
+                &times;
+            </span>
+
+            <h2>Apply for Job</h2>
+
+            <form id="applicationForm">
+
+                <input
+                    type="text"
+                    id="applicantName"
+                    placeholder="Your Full Name"
+                    required
+                >
+
+                <input
+                    type="email"
+                    id="applicantEmail"
+                    placeholder="Your Email"
+                    required
+                >
+
+                <input
+                    type="text"
+                    id="applicantPhone"
+                    placeholder="Phone Number"
+                    required
+                >
+
+                <textarea
+                    id="applicantMessage"
+                    placeholder="Why are you interested in this job?"
+                    required
+                ></textarea>
+
+                <button type="submit">
+                    Submit Application
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
